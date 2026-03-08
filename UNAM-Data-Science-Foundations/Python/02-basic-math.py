@@ -93,7 +93,7 @@ print(s)  # with print(), special characters are interpreted, so \n produces new
 #First line.
 #Second line.
 
-print(r'C:\some\name')
+print('C:\some\name')
 #C:\some
 #ame
 
